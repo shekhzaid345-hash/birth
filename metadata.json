@@ -1,0 +1,6 @@
+{
+  "name": "HAPPY BIRTHDAY DEAR SUMAIYA ❤️",
+  "description": "A private, emotional, interactive birthday experience for Sumaiya.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
